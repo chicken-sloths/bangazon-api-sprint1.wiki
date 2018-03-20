@@ -1,1 +1,11 @@
 Welcome to the bangazon-api-sprint1 wiki!
+
+### Data Types
+- [Employee](../employee)
+- [Department](../department)
+- [Training_Program](../training_program)
+- [Computer](../computer)
+- [Customer](../customer)
+- [Product](../product)
+- [Order](../order)
+- [Payment_Type](../payment_type)
