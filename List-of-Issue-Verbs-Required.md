@@ -1,49 +1,49 @@
-#1 Access Customers  
+## Issue #1 Access Customers  
 	GET
 	POST
 	PUT  
 
-#2 Access Product  
+## Issue #2 Access Product  
 	GET
 	POST
 	PUT
 	DELETE  
 
-#3 Access Payment Type  
+## Issue #3 Access Payment Type  
 	GET
 	POST
 	PUT
 	DELETE  
 
-#4 Access Order  
+## Issue #4 Access Order  
 	GET
 	POST
 	PUT
 	DELETE 
  
-#5 Access Product Type  
+## Issue #5 Access Product Type  
 	GET
 	POST
 	PUT
 	DELETE  
 
-#6 Access Employees  
+## Issue #6 Access Employees  
 	GET
 	POST
 	PUT  
 
-#7 Access Department  
+## Issue #7 Access Department  
 	GET
 	POST
 	PUT  
 
-#8 Access Computer  
+## Issue #8 Access Computer  
 	GET
 	POST
 	PUT
 	DELETE 
    
-#9 Access Training Program  
+## Issue #9 Access Training Program  
 	GET
 	POST
 	PUT
