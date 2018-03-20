@@ -19,13 +19,13 @@ Sample response:
       {
          "product_id": 156,
          "name": "Kite",
-         "price": 14.25
+         "price": 14.25,
          "quantity": 1
       },
       {
          "product_id": 212,
          "name": "Roller blades",
-         "price": 88.99
+         "price": 88.99,
          "quantity": 1
       }
    ]
