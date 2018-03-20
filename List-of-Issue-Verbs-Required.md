@@ -1,42 +1,42 @@
 #1 Access Customers  
 	GET
 	POST
-	PUT
+	PUT  
 #2 Access Product  
 	GET
 	POST
 	PUT
-	DELETE
+	DELETE  
 #3 Access Payment Type  
 	GET
 	POST
 	PUT
-	DELETE
+	DELETE  
 #4 Access Order  
 	GET
 	POST
 	PUT
-	DELETE
+	DELETE  
 #5 Access Product Type  
 	GET
 	POST
 	PUT
-	DELETE
+	DELETE  
 #6 Access Employees  
 	GET
 	POST
-	PUT
+	PUT  
 #7 Access Department  
 	GET
 	POST
-	PUT
+	PUT  
 #8 Access Computer  
 	GET
 	POST
 	PUT
-	DELETE
+	DELETE    
 #9 Access Training Program  
 	GET
 	POST
 	PUT
-	DELETE (but only if the start date is in the future)
+	DELETE (but only if the start date is in the future)  
