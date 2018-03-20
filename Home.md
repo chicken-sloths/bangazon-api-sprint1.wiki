@@ -1,6 +1,6 @@
 Welcome to the bangazon-api-sprint1 wiki!
 ### ERD
-- [Product ERD](../Products-ERD-Notes)
+- [Product ERD](/Products-ERD-Notes)
 
 ### Data Types
 - [Employee](../employee)
