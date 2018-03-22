@@ -4,7 +4,7 @@ Welcome to the bangazon-api-sprint1 wiki!
 - [Employee ERD](./Employee-ERD)
 
 ### Function Documentation
-- [generateSqlTable()](./generateSqlTable-())
+- [generateSqlTable()](./generateSqlTable())
 - [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
 
 
