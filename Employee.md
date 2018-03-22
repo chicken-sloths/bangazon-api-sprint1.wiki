@@ -1,6 +1,6 @@
 ## Properties
-- `employee_id`: unique autoincrementing integer id
-- `first_name`, `last_name`: strings
+- `employee_id`: primary key
+- `first_name`, `last_name`
 - `department_id`: foreign key for `Department`
 
 ## Endpoints
