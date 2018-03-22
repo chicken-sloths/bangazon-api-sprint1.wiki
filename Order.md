@@ -1,7 +1,7 @@
 ## Properties
 - `order_id`: primary key
 - `customer_id`: foreign key for `Customer`
-- `payment_type_id`: foreign key for `Payment_Option`
+- `payment_option_id`: foreign key for `Payment_Option`
 
 ## Endpoints
 |Endpoint|Method|Purpose|
