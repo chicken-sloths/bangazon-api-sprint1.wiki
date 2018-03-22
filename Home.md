@@ -17,6 +17,7 @@ Welcome to the bangazon-api-sprint1 wiki!
 - [Product](./product)
 - [Order](./order)
 - [Payment_Type](./payment_type)
+- [Product_Type](./product_type)
 
 ### HTTP Verbs
 - [List of HTTP Verbs](./List-of-Issues-and-Their-Required-Verbs)
