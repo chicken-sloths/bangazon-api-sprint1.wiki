@@ -5,7 +5,7 @@ Outline: [verb][amount][table]
 
 1. getSingleProduct
 
-1. getAllProduct
+1. getAllProducts
 
 1. putProduct
 
