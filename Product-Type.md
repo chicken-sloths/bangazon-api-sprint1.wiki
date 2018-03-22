@@ -8,7 +8,7 @@
 |`/product-type`|`GET`|Get all product types|
 |`/product-type`|`POST`|Create new product type|
 |`/product-type/:id`|`GET`|Get one product type by ID|
-|`/product-type/:id`|`PUT/PATCH`|Edit existing product type|
+|`/product-type/:id`|`PUT`|Edit existing product type|
 |`/product-type/:id`|`DELETE`|Delete existing product type|
 
 ### `GET /product-type/21`
