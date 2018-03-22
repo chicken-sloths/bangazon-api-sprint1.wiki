@@ -18,3 +18,4 @@ Expected request body:
   "purchase_date": "2015-12-04T00:59:32.861Z",
   "decommission_date": "2016-10-06T21:33:09.058Z" }
 ```
+Returns `id` of new `Computer`.
