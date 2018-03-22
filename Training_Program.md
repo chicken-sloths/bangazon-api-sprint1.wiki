@@ -1,3 +1,10 @@
+## Properties
+- `training_program_id`: primary key
+- `start_date`, `end_date`
+- `max_capacity`
+- `name`
+
+## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/training_programs`|`GET`|Get all training programs|
