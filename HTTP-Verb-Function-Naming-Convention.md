@@ -1,5 +1,6 @@
 ## Function Naming Convention
-[verb][amount][table]
+Outline: [verb][amount][table]
+
 ### Products 
 
 1. getSingleProduct
