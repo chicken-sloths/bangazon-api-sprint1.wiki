@@ -1,5 +1,6 @@
 ## Properties
 - `department_id`: primary key
+- `supervisor_id`: foreign key for `Employee`
 - `expense_budget`
 - `name`
 
