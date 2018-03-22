@@ -1,3 +1,12 @@
+## Properties
+- `product_key`: primary key
+- `price`
+- `title`
+- `description`
+- `product_type_id`: foreign key for `Product_Type`
+- `creator_id`: foreign key for `Customer`
+
+## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/products`|`GET`|Get all products|
