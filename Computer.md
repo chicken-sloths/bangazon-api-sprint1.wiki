@@ -1,3 +1,9 @@
+## Properties
+- `computer_id`: primary key
+- `purchase_date`, `decommission_date`
+
+## Endpoints
+
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/computers`|`GET`|Get all computers|
