@@ -1,3 +1,9 @@
+## Properties
+- `employee_id`: unique autoincrementing integer id
+- `first_name`, `last_name`: strings
+- `department_id`: foreign key for `Department`
+
+## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/employees`|`GET`|Get all employees|
