@@ -5,6 +5,8 @@ Welcome to the bangazon-api-sprint1 wiki!
 
 ### Function Documentation
 - [generateSqlTable()](./generateSqlTable-())
+- [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
+
 
 ### Route Endpoints and Returned Properties
 - [Employee](./employee)
