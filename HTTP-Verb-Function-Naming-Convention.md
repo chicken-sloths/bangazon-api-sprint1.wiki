@@ -1,7 +1,7 @@
 ## Function Naming Convention
 Outline: [verb][amount][table, plural or not plural]
 
-### Products 
+### Products Example
 
 1. getSingleProduct
 
