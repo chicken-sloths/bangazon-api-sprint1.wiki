@@ -1,3 +1,10 @@
+## Properties
+- `department_id`: primary key
+- `expense_budget`
+- `name`
+
+## Endpoints
+
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/departments`|`GET`|Get all departments|
