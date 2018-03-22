@@ -17,7 +17,7 @@ generateSqlTable(
       thirty_seven INTEGER`,
     dataToIterateOver: computers,
     valuesToInsert: [
-      null,
+      `computer_id`,
       `purchaseDate`, 
       `decommissionDate`, 
       `aNumber`, 
