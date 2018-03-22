@@ -2,14 +2,14 @@
 [verb][amount][table]
 ### Products 
 
-getSingleProduct
+1. getSingleProduct
 
-getAllProduct
+1. getAllProduct
 
-putProduct
+1. putProduct
 
-patchProduct
+1. patchProduct
 
-deleteProduct
+1. deleteProduct
 
-postProduct
+1. postProduct
