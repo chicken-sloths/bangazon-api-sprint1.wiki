@@ -11,4 +11,4 @@
 |`/departments`|`GET`|Get all departments|
 |`/departments`|`POST`|Create new department|
 |`/departments/:id`|`GET`|Get one department by ID|
-|`/departments/:id`|`PUT/PATCH`|Edit existing department|
+|`/departments/:id`|`PUT`|Edit existing department|
