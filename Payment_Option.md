@@ -1,3 +1,10 @@
+## Properties
+- `payment_option_id`: primary key
+- `type`
+- `account_number`
+- `customer_id`: foreign key for `Customer`
+
+## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
 |`/payment_types`|`GET`|Get all payment types|
