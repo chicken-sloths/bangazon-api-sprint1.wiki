@@ -1,5 +1,5 @@
 ## Properties
-- `customer_id`: unique autoincrementing integer id
+- `customer_id`: primary key
 - `first_name`, `last_name`: strings
 - `account_creation_date`
 - `street_address`, `city`, `state`, `postal_code`
