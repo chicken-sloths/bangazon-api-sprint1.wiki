@@ -6,7 +6,7 @@ Welcome to the bangazon-api-sprint1 wiki!
 ### Function Documentation
 - [generateSqlTable()](./generateSqlTable-())
 
-### Data Types
+### Data Types & Routes
 - [Employee](./employee)
 - [Department](./department)
 - [Training_Program](./training_program)
