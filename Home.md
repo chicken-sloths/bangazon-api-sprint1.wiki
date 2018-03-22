@@ -3,6 +3,9 @@ Welcome to the bangazon-api-sprint1 wiki!
 - [Product ERD](./Products-ERD-Notes)
 - [Employee ERD](./Employee-ERD)
 
+## Function Documentation
+- [generateSqlTable()](./generateSqlTable-())
+
 ### Data Types
 - [Employee](./employee)
 - [Department](./department)
