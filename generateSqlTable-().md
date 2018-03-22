@@ -1,7 +1,7 @@
 # Description
 generateSqlTable () is a function that will automate the creation, possible dropping, and insertion of tables into our database.
 
-## Steps to Test Solution
+## Steps to Use
 
 1.  Require in the file sqlRunTemplate.js
 1. Follow the documentation in running it, or use the below example code, which should create a table called computers.  You will have to use [Jordan's Computer JSON](https://github.com/jordan-castelloe/node-exercises/blob/master/bangazon-db/data/json/computers.json) data to test.  This data would be put into the variable computers.
