@@ -1,5 +1,5 @@
 ## Function Naming Convention
-Outline: [verb][amount][table]
+Outline: [verb][amount][table, plural or not plural]
 
 ### Products 
 
