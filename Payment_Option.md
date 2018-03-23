@@ -7,8 +7,8 @@
 ## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
-|`/payment_types`|`GET`|Get all payment types|
-|`/payment_types`|`POST`|Create new payment type|
-|`/payment_types/:id`|`GET`|Get one payment type by ID|
-|`/payment_types/:id`|`PUT`|Edit existing payment type|
-|`/payment_types/:id`|`DELETE`|Delete existing payment type|
+|`/payment-types`|`GET`|Get all payment types|
+|`/payment-types`|`POST`|Create new payment type|
+|`/payment-types/:id`|`GET`|Get one payment type by ID|
+|`/payment-types/:id`|`PUT`|Edit existing payment type|
+|`/payment-types/:id`|`DELETE`|Delete existing payment type|
