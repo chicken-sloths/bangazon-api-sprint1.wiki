@@ -10,6 +10,7 @@
 |`/computers`|`POST`|Create new computer|
 |`/computers/:id`|`GET`|Get one computer by ID|
 |`/computers/:id`|`PUT`|Edit existing computer|
+|`/computers/:id`|`DELETE`|Delete one computer by ID|
 
 ### `POST /computers/`
 Expected request body:
