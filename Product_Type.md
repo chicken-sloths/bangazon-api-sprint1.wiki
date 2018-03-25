@@ -5,11 +5,11 @@
 ## Endpoints
 |Endpoint|Method|Purpose|
 |-|-|-|
-|`/product-type`|`GET`|Get all product types|
-|`/product-type`|`POST`|Create new product type|
-|`/product-type/:id`|`GET`|Get one product type by ID|
-|`/product-type/:id`|`PUT`|Edit existing product type|
-|`/product-type/:id`|`DELETE`|Delete existing product type|
+|`/product-types`|`GET`|Get all product types|
+|`/product-types`|`POST`|Create new product type|
+|`/product-types/:id`|`GET`|Get one product type by ID|
+|`/product-types/:id`|`PUT`|Edit existing product type|
+|`/product-types/:id`|`DELETE`|Delete existing product type|
 
 ### `GET /product-type/21`
 
