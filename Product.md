@@ -45,40 +45,11 @@ Returns `array` of `Product`.
     "description": "Sleek",
     "product_type_id": 0,
     "creator_id": 6
-  },
-  {
-    "product_id": 2,
-    "price": "148.00",
-    "title": "Handmade Plastic Soap",
-    "description": "Sleek",
-    "product_type_id": 9,
-    "creator_id": 15
-  },
-  {
-    "product_id": 3,
-    "price": "384.00",
-    "title": "Gorgeous Granite Hat",
-    "description": "Handmade",
-    "product_type_id": 3,
-    "creator_id": 2
   }
 ]
 ```
 
-### `POST /products/`
-Expected request body:
-```json
-{
-  "price": "199999999.99",
-  "title": "The Red Jewel",
-  "description": "A red jewel",
-  "product_type_id": "1",
-  "creator_id": "1"
-}
-```
-Returns `id` of new `Product`.
-
-### `PUT /products/:id`
+### `POST /products/`, `PUT /products/:id`
 Expected request body:
 ```json
 {
