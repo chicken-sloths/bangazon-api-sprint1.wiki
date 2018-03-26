@@ -13,24 +13,20 @@
 |`/computers/:id`|`DELETE`|Delete one computer by ID|
 
 ### `GET /computers`
-Returns an array of `Product`s.
+Returns an array of `Computer`s.
 ```json
 [
   {
-    "product_id": 0,
-    "price": "19.00",
-    "title": "Rustic Concrete Bacon",
-    "description": "Intelligent",
-    "product_type_id": 4,
-    "creator_id": 24
+    "computer_id": 0,
+    "mac_address": "0e:d8:3e:cc:4f:c1",
+    "purchase_date": "2016-10-08T13:17:00.534Z",
+    "decommission_date": "2017-06-22T09:18:52.019Z"
   },
   {
-    "product_id": 1,
-    "price": "474.00",
-    "title": "Fantastic Metal Bike",
-    "description": "Sleek",
-    "product_type_id": 0,
-    "creator_id": 6
+    "computer_id": 1,
+    "mac_address": "41:09:b5:24:50:f1",
+    "purchase_date": "2015-06-10T07:13:51.477Z",
+    "decommission_date": "2018-01-31T21:07:43.552Z"
   }
 ]
 ```
