@@ -42,7 +42,7 @@ Returns a `Payment Option` object:
 }
 ```
 
-### `POST /payment-options`
+### `POST /payment-options`, `PUT /payment-options/:id`
 Expected request body:
 ```json
 {
@@ -52,17 +52,7 @@ Expected request body:
   "customer_id": 9
 }
 ```
-
-### `PUT /payment-options/:id`
-Expected request body:
-```json
-{
-  "payment_option_id": 1,
-  "type": "invoice",
-  "account_number": "79276766",
-  "customer_id": 9
-}
-```
+Returns `id` of new/edited `Payment Option`.
 
 ### `DELETE /payment-options/:id`
 Returns the number of rows deleted.
