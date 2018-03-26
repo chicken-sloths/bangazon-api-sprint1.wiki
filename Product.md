@@ -28,7 +28,7 @@ Expected request body:
 ```
 Returns `id` of new `Product`.
 
-### `PUT/products/`
+### `PUT /products/:id`
 Expected request body:
 ```json
 {
@@ -40,3 +40,6 @@ Expected request body:
 }
 ```
 Returns `id` of `Product`.
+
+### `DELETE /products/:id`
+Returns `amount` of `rows` deleted.
