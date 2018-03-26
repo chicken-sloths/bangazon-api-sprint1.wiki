@@ -14,9 +14,11 @@ Welcome to the bangazon-api-sprint1 wiki!
 - [Product ERD](./Products-ERD-Notes)
 - [Employee ERD](./Employee-ERD)
 
-### Function Documentation
+### Function & Contribution Documentation
 - [generateSqlTable()](./generateSqlTable())
 - [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
+- [CLI Commands](./CLI-Commands)
+
 
 ### HTTP Verbs
 - [List of HTTP Verbs](./List-of-Issues-and-Their-Required-Verbs)
