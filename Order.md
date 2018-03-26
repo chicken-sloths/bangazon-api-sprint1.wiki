@@ -50,26 +50,11 @@ Returns `array` of `Orders`.
    "order_id": 2,
    "customer_id": 40,
    "payment_type_id": 3
-  },
-  {
-    "order_id": 3,
-    "customer_id": 2,
-    "payment_type_id": 9
   }
 ]
 ```
 
-### `POST /products/`
-Expected request body:
-```json
-{
-   "customer_id": 16,
-   "payment_type_id": 83
-}
-```
-Returns `id` of new `Product`.
-
-### `PUT /products/:id`
+### `POST /products/`, `PUT /products/:id`
 Expected request body:
 ```json
 {
