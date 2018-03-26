@@ -31,20 +31,37 @@ Returns an array of `Computer`s.
 ]
 ```
 
+### `GET /computers/:id`
+Returns a `Computer`.
+```json
+{
+  "computer_id": 0,
+  "mac_address": "0e:d8:3e:cc:4f:c1",
+  "purchase_date": "2016-10-08T13:17:00.534Z",
+  "decommission_date": "2017-06-22T09:18:52.019Z"
+}
+```
+
 ### `POST /computers`
 Expected request body:
 ```json
-{ "mac_address": "be:23:ab:d4:57:4f",
-  "purchase_date": "2015-12-04T00:59:32.861Z",
-  "decommission_date": "2016-10-06T21:33:09.058Z" }
+{
+  "computer_id": 0,
+  "mac_address": "0e:d8:3e:cc:4f:c1",
+  "purchase_date": "2016-10-08T13:17:00.534Z",
+  "decommission_date": "2017-06-22T09:18:52.019Z"
+}
 ```
 Returns `id` of new `Computer`.
 
 ### `PUT /computers/:id`
 Expected request body:
 ```json
-{ "mac_address": "be:23:ab:d4:57:4f",
-  "purchase_date": "2015-12-04T00:59:32.861Z",
-  "decommission_date": "2016-10-06T21:33:09.058Z" }
+{
+  "computer_id": 0,
+  "mac_address": "0e:d8:3e:cc:4f:c1",
+  "purchase_date": "2016-10-08T13:17:00.534Z",
+  "decommission_date": "2017-06-22T09:18:52.019Z"
+}
 ```
 Returns `id` of new `Computer`.
