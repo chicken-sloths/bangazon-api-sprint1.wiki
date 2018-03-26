@@ -42,7 +42,7 @@ Returns a `Computer`:
 }
 ```
 
-### `POST /computers`
+### `POST /computers`, `PUT /computers/:id`
 Expected request body:
 ```json
 {
@@ -52,16 +52,7 @@ Expected request body:
   "decommission_date": "2017-06-22T09:18:52.019Z"
 }
 ```
-Returns `id` of new `Computer`.
+Returns `id` of new/edited `Computer`.
 
-### `PUT /computers/:id`
-Expected request body:
-```json
-{
-  "computer_id": 0,
-  "mac_address": "0e:d8:3e:cc:4f:c1",
-  "purchase_date": "2016-10-08T13:17:00.534Z",
-  "decommission_date": "2017-06-22T09:18:52.019Z"
-}
-```
-Returns `id` of new `Computer`.
+### `DELETE /computers/:id`
+Returns the number of rows deleted.
