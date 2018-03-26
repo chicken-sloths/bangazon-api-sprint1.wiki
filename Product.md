@@ -27,3 +27,16 @@ Expected request body:
 }
 ```
 Returns `id` of new `Product`.
+
+### `PUT/products/`
+Expected request body:
+```json
+{
+  "price": "199999999.99",
+  "title": "The Blue Jewel",
+  "description": "A bluejewel",
+  "product_type_id": "1",
+  "creator_id": "1"
+}
+```
+Returns `id` of `Product`.
