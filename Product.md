@@ -18,12 +18,12 @@
 ### `POST /products/`
 Expected request body:
 ```json
-      {
-	"price": "199999999.99",
-	"title": "The Red Jewel",
-	"description": "A red jewel",
-	"product_type_id": "1",
-	"creator_id": "1"
-      }
+{
+"price": "199999999.99",
+"title": "The Red Jewel",
+"description": "A red jewel",
+"product_type_id": "1",
+"creator_id": "1"
+}
 ```
 Returns `id` of new `Product`.
