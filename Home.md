@@ -1,14 +1,5 @@
 Welcome to the bangazon-api-sprint1 wiki!
-### ERD
-- [Product ERD](./Products-ERD-Notes)
-- [Employee ERD](./Employee-ERD)
-
-### Function Documentation
-- [generateSqlTable()](./generateSqlTable())
-- [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
-
-
-### Route Endpoints and Returned Properties
+### API Access Paths & Table Information
 - [Employee](./employee)
 - [Department](./department)
 - [Training_Program](./training_program)
@@ -18,6 +9,14 @@ Welcome to the bangazon-api-sprint1 wiki!
 - [Order](./order)
 - [Payment_Option](./payment_option)
 - [Product_Type](./product_type)
+
+### ERD
+- [Product ERD](./Products-ERD-Notes)
+- [Employee ERD](./Employee-ERD)
+
+### Function Documentation
+- [generateSqlTable()](./generateSqlTable())
+- [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
 
 ### HTTP Verbs
 - [List of HTTP Verbs](./List-of-Issues-and-Their-Required-Verbs)
