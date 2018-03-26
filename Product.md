@@ -29,6 +29,7 @@ Returns `a` `Product`.
 ### `GET /products/`
 Returns `array` of `Product`.
 ```
+[
   {
     "product_id": 0,
     "price": "19.00",
