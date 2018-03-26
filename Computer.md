@@ -12,7 +12,7 @@
 |`/computers/:id`|`PUT`|Edit existing computer|
 |`/computers/:id`|`DELETE`|Delete one computer by ID|
 
-### `POST /computers/`
+### `POST /computers/`, `PUT /compusters/:id`
 Expected request body:
 ```json
 { "mac_address": "be:23:ab:d4:57:4f",
