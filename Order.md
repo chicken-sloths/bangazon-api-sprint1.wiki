@@ -21,7 +21,7 @@ Sample response:
    "order_id": 21,
    "customer_id": 16,
    "payment_type_id": 83,
-   "products": [
+   "Products": [
       {
          "product_id": 156,
          "name": "Kite",
@@ -37,3 +37,51 @@ Sample response:
    ]
 }
 ```
+
+
+
+```
+### `GET /orders/`
+Returns `array` of `Orders`.
+```
+[
+  {
+   "order_id": 1,
+   "customer_id": 16,
+   "payment_type_id": 83
+  },
+  {
+   "order_id": 2,
+   "customer_id": 40,
+   "payment_type_id": 3
+  },
+  {
+    "order_id": 3,
+    "customer_id": 2,
+    "payment_type_id": 9
+  }
+]
+```
+
+### `POST /products/`
+Expected request body:
+```json
+{
+   "customer_id": 16,
+   "payment_type_id": 83
+}
+```
+Returns `id` of new `Product`.
+
+### `PUT /products/:id`
+Expected request body:
+```json
+{
+   "customer_id": 16,
+   "payment_type_id": 83
+}
+```
+Returns `id` of new/edited `Product`.
+
+### `DELETE /products/:id`
+Returns `amount` of `rows` deleted.
