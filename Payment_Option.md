@@ -13,7 +13,7 @@
 |`/payment-options/:id`|`PUT`|Edit existing payment type|
 |`/payment-options/:id`|`DELETE`|Delete existing payment type|
 
-### GET `/payment-options`
+### `GET /payment-options`
 Returns an array of `Payment Option`s:
 ```json
 [
@@ -63,3 +63,6 @@ Expected request body:
   "customer_id": 9
 }
 ```
+
+### `DELETE /payment-options/:id`
+Returns the number of rows deleted.
