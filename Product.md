@@ -89,7 +89,7 @@ Expected request body:
   "creator_id": "1"
 }
 ```
-Returns `id` of `Product`.
+Returns `id` of new/edited `Product`.
 
 ### `DELETE /products/:id`
 Returns `amount` of `rows` deleted.
