@@ -15,6 +15,44 @@
 |`/products/:id`|`PUT`|Edit existing product|
 |`/products/:id`|`DELETE`|Delete existing product|
 
+### `GET/products/`
+Returns array of new `Product`.
+```
+  {
+    "product_id": 0,
+    "price": "19.00",
+    "title": "Rustic Concrete Bacon",
+    "description": "Intelligent",
+    "product_type_id": 4,
+    "creator_id": 24
+  },
+  {
+    "product_id": 1,
+    "price": "474.00",
+    "title": "Fantastic Metal Bike",
+    "description": "Sleek",
+    "product_type_id": 0,
+    "creator_id": 6
+  },
+  {
+    "product_id": 2,
+    "price": "148.00",
+    "title": "Handmade Plastic Soap",
+    "description": "Sleek",
+    "product_type_id": 9,
+    "creator_id": 15
+  },
+  {
+    "product_id": 3,
+    "price": "384.00",
+    "title": "Gorgeous Granite Hat",
+    "description": "Handmade",
+    "product_type_id": 3,
+    "creator_id": 2
+  }
+]
+```
+
 ### `POST /products/`
 Expected request body:
 ```json
