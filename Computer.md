@@ -13,7 +13,7 @@
 |`/computers/:id`|`DELETE`|Delete one computer by ID|
 
 ### `GET /computers`
-Returns an array of `Computer`s.
+Returns an array of `Computer`s:
 ```json
 [
   {
@@ -32,7 +32,7 @@ Returns an array of `Computer`s.
 ```
 
 ### `GET /computers/:id`
-Returns a `Computer`.
+Returns a `Computer`:
 ```json
 {
   "computer_id": 0,
