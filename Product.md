@@ -14,9 +14,20 @@
 |`/products/:id`|`GET`|Get one product by ID|
 |`/products/:id`|`PUT`|Edit existing product|
 |`/products/:id`|`DELETE`|Delete existing product|
-
-### `GET/products/`
-Returns array of new `Product`.
+### `GET /products/:id`
+Returns `a` `Product`.
+```
+{
+  "product_id": 4,
+  "price": "9.00",
+  "title": "Fantastic Wooden Pants",
+  "description": "Handcrafted",
+  "product_type_id": 4,
+  "creator_id": 3
+}
+```
+### `GET /products/`
+Returns `array` of `Product`.
 ```
   {
     "product_id": 0,
