@@ -37,10 +37,6 @@ Sample response:
    ]
 }
 ```
-
-
-
-```
 ### `GET /orders/`
 Returns `array` of `Orders`.
 ```
