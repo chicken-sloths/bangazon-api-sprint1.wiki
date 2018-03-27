@@ -11,11 +11,11 @@
 - ERD
      - [Product ERD](./Products-ERD-Notes)
      - [Employee ERD](./Employee-ERD)
-- Function & Contribution Documentation
+- Contribution Documentation
      - [generateSqlTable()](./generateSqlTable())
      - [HTTP Verb Function Naming Convention](./HTTP-Verb-Function-Naming-Convention)
      - [CLI Commands](./CLI-Commands)
-- HTTP Verbs
+- HTTP Verbs Required
      - [List of HTTP Verbs](./List-of-Issues-and-Their-Required-Verbs)
 - Status Codes
      - [List of Status Codes](./status-codes)
