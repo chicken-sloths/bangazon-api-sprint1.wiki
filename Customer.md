@@ -15,7 +15,7 @@
 |`/customers/:id`|`PUT`|Edit existing customer|
 |`/customers?active=false`|`GET`|Get customers who haven't placed any orders yet|
 
-### `GET/customers/`
+### `GET /customers/`
 Expected content `returned`:
 JSON Object of all customers in our database
 
