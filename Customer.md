@@ -19,6 +19,12 @@
 Expected content `returned`:
 JSON Object of all customers in our database
 
+
+### `GET /customers?active=false`
+
+Returns a JSON Object of all customers who do not have any past orders.
+
+
 ### `POST /customers/`, `PUT /customers/:id`
 Expected request body:
 ```json
@@ -35,6 +41,3 @@ Expected request body:
 ```
 Returns `id` of new `Customer`.
 
-### `GET /customers?active=false`
-
-Returns a JSON Object of all customers who do not have any past orders.
