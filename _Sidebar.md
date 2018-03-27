@@ -17,6 +17,5 @@
      - [CLI Commands](./CLI-Commands)
 - HTTP Verbs
      - [List of HTTP Verbs](./List-of-Issues-and-Their-Required-Verbs)
-
-### Status Codes
-- [List of Status Codes](./status-codes)
+- Status Codes
+     - [List of Status Codes](./status-codes)
