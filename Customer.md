@@ -15,6 +15,10 @@
 |`/customers/:id`|`PUT`|Edit existing customer|
 |`/customers?active=false`|`GET`|Get customers who haven't placed any orders yet|
 
+### `GET/customers/`
+Expected content `returned`:
+JSON Object of all customers in our database
+
 ### `POST /customers/`, `PUT /customers/:id`
 Expected request body:
 ```json
@@ -31,7 +35,7 @@ Expected request body:
 ```
 Returns `id` of new `Customer`.
 
-### `GET/customers/`, `PUT /customers/:id`
+### `PUT /customers/:id`
 Expected request body:
 ```json
 {
